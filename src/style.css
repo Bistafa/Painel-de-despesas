@@ -1,0 +1,230 @@
+:root {
+  color: #f3f4f6;
+  background: #0b0f19;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #121826 0%, #090c13 100%);
+  color: #f3f4f6;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.sidebar,
+.card {
+  background: #121826;
+  border: 1px solid #232b3b;
+  border-radius: 20px;
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+.sidebar {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sidebar h1,
+.card h2 {
+  margin: 0;
+  color: #f9fafb;
+}
+
+.summary-card {
+  background: #0f1523;
+  border: 1px solid #2a3348;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.summary-label {
+  margin: 0 0 8px;
+  color: #9ca3af;
+  font-size: 0.95rem;
+}
+
+.summary-value {
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1db954;
+}
+
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.category-list li {
+  display: flex;
+  justify-content: space-between;
+  color: #d1d5db;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.card {
+  padding: 24px;
+}
+
+.expense-form {
+  display: grid;
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.expense-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #d1d5db;
+  font-weight: 600;
+}
+
+.expense-form input,
+.expense-form select {
+  border: 1px solid #2f3b52;
+  border-radius: 12px;
+  padding: 10px 12px;
+  color: #f9fafb;
+  background: #0f1523;
+}
+
+.expense-form input::placeholder {
+  color: #6b7280;
+}
+
+.form-message {
+  min-height: 1.2rem;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.form-message.error {
+  color: #f87171;
+}
+
+.form-message.success {
+  color: #4ade80;
+}
+
+.expense-form button,
+.remove-button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #1db954, #15803d);
+  color: #ffffff;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.expense-form button:hover,
+.remove-button:hover {
+  transform: translateY(-1px);
+  opacity: 0.95;
+}
+
+.expense-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.expense-item,
+.empty-state {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  background: #0f1523;
+  border: 1px solid #2a3348;
+  border-radius: 14px;
+}
+
+.expense-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.expense-title {
+  margin: 0;
+  font-size: 1rem;
+  color: #f9fafb;
+}
+
+.expense-meta {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.expense-value {
+  color: #f3f4f6;
+  font-weight: 600;
+}
+
+.expense-badge {
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: #1f2937;
+  color: #93c5fd;
+  font-size: 0.8rem;
+}
+
+.empty-state {
+  justify-content: center;
+  color: #9ca3af;
+}
+
+@media (max-width: 800px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    padding: 16px;
+  }
+
+  .sidebar {
+    order: -1;
+  }
+}
